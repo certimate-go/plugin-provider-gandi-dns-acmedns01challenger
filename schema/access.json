@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "gandi-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.gandi-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

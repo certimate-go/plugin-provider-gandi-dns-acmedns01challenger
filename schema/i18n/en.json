@@ -1,0 +1,6 @@
+{
+  "plugin.gandi-dns.name": "Gandi",
+  "plugin.gandi-dns.description": "ACME DNS-01 via Gandi.",
+  "plugin.gandi-dns.access.apiKey": "API key",
+  "plugin.gandi-dns.config.httpTimeout": "API request timeout in seconds"
+}

@@ -1,0 +1,6 @@
+{
+  "plugin.gandi-dns.name": "Gandi",
+  "plugin.gandi-dns.description": "通过 Gandi 完成 ACME DNS-01 验证。",
+  "plugin.gandi-dns.access.apiKey": "API 密钥",
+  "plugin.gandi-dns.config.httpTimeout": "HTTP 超时"
+}
